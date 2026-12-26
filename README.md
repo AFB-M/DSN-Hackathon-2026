@@ -69,4 +69,4 @@ To capture pricing power, relative shelf exposure, and store-level dynamics, the
 ├── final_submission.csv    # Baseline ensemble submission
 ├── submission_v2.csv       # Enhanced feature-engineered ensemble submission
 ├── README.md               # Project documentation
-└── data/                   # (Not tracked) train.csv, test.csv, sample_submission.csv
+└── data/                   # train.csv, test.csv, sample_submission.csv
