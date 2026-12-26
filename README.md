@@ -1,7 +1,7 @@
 # DSN AI Bootcamp Qualification Hackathon 2026 — ML Track
 
 **Project:** Mart Product-Store Sales Prediction   
-**Competition:** [DSN Bootcamp Qualification Hackathon 2026 (ML Track) — Kaggle](https://www.kaggle.com/competitions/dsn-bootcamp-qualification-hackathon-2026-ml-track/overview)  
+**Competition:** [DSN Bootcamp Qualification Hackathon 2026 (ML Track)](https://www.kaggle.com/competitions/dsn-bootcamp-qualification-hackathon-2026-ml-track/overview)  
 
 ---
 
