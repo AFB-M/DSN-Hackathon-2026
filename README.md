@@ -66,7 +66,7 @@ To capture pricing power, relative shelf exposure, and store-level dynamics, the
 
 ```text
 ├── notebook.ipynb          # Jupyter notebook
-├── final_submission.csv    # Baseline ensemble submission
+├── final_submission.csv    # Baseline submission
 ├── submission_v2.csv       # Enhanced feature-engineered ensemble submission
 ├── README.md               # Project documentation
 └── data/                   # train.csv, test.csv, sample_submission.csv
